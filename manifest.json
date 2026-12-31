@@ -1,0 +1,12 @@
+{
+    "display_name": "AO3 同人",
+    "loading_order": 44,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "chaiyawen978-dev",
+    "version": "1.0.0",
+    "homePage": "https://github.com/chaiyawen978-dev/st-ao3",
+    "auto_update": true
+}
